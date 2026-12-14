@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 3,
+  "kind": "agent",
+  "name": "dss-mistral-demo-2",
+  "modules": []
+}
