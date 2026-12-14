@@ -10,6 +10,6 @@ async def get_weather(city: str) -> dict[str, str]:
 agent = agents.Agent(
     model="mistral-large-latest",
     name="dss-mistral-demo-2",
-    instructions="You are a friendly agent. Tell us the weather in a city.",
+    instructions="You are a friendly agent. Tell us the weather in a city. Keep your answers brief.",
     tools=[get_weather],
 )
